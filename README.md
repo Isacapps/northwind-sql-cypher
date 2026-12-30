@@ -2,7 +2,7 @@
 
 The same 22 questions on the Northwind sales database, answered twice: in SQL on the relational tables and in Cypher on the graph version.
 
-Exercises from the Database Management course, MSc at the University of Brescia (2024). The questions come from the course, the answers are mine. They were corrected before publishing.
+Exercises from the Database Management course, MSc at the University of Brescia (2024). The questions come from the course, the answers are mine.
 
 ## Files
 
@@ -22,13 +22,6 @@ Northwind is a public sample database created by Microsoft ([original version](h
 | Customers without orders | 2 of 91 |
 | Products never ordered | none |
 | Orders with more than 10 different products | 1 (order 11077, 25 products) |
-
-## Corrections
-
-- **Sales amounts (9):** I had used the current list price. With the price and discount of each order the total is 1,265,793 instead of 1,449,062.
-- **More than 10 products (20):** I had summed the quantities, which gives 766 orders. Counting different products gives 1. Both versions are in the files.
-- **Orders per employee (14):** I had grouped by first name only, which would merge two employees with the same name. Now it groups by employee id.
-- **Cypher (13, 18):** 13 used `= NULL`, which is never true, and 18 returned an order that does not exist. Both now use a `NOT` pattern.
 
 ## Check
 
